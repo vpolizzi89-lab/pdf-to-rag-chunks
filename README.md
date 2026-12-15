@@ -1,5 +1,7 @@
 # pdf-to-rag-chunks
 
+We're on Product Hunt today, and feedback is welcome: [PDF to Markdown Converter on Product Hunt](https://www.producthunt.com/posts/pdf-to-markdown-converter-3)
+
 Convert public **PDF links to Markdown** and split the result into **heading-aware chunks** (JSON Lines) that you can embed and load into a RAG index. Each chunk keeps its source file, the heading path and the page it starts on. It uses the Apify Actor [PDF to Markdown Converter for LLMs & RAG (No OCR)](https://apify.com/classical_warbler/pdf-to-markdown), which reads the PDF's text layer (no OCR, no AI model, so the same PDF gives the same Markdown).
 
 ## Setup
